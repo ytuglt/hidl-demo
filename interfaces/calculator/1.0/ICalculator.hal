@@ -1,0 +1,45 @@
+package vendor.example.calculator@1.0;
+
+/**
+ * 计算器HIDL接口
+ */
+interface ICalculator {
+    /**
+     * 加法运算
+     * @param a 第一个操作数
+     * @param b 第二个操作数
+     * @return result 计算结果
+     */
+    add(int32_t a, int32_t b) generates (int32_t result);
+    
+    /**
+     * 减法运算
+     * @param a 被减数
+     * @param b 减数
+     * @return result 计算结果
+     */
+    subtract(int32_t a, int32_t b) generates (int32_t result);
+    
+    /**
+     * 乘法运算
+     * @param a 第一个操作数
+     * @param b 第二个操作数
+     * @return result 计算结果
+     */
+    multiply(int32_t a, int32_t b) generates (int32_t result);
+    
+    /**
+     * 除法运算
+     * @param a 被除数
+     * @param b 除数
+     * @return status 状态码（0表示成功，-1表示除零错误）
+     * @return result 计算结果
+     */
+    divide(int32_t a, int32_t b) generates (int32_t status, int32_t result);
+    
+    /**
+     * 获取服务版本信息
+     * @return version 版本字符串
+     */
+    getVersion() generates (string version);
+};

@@ -1,0 +1,4 @@
+{
+   "inheritedInterfaces" : [],
+   "interface" : "vendor.example.calculator@1.0::ICalculator"
+}

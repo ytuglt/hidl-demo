@@ -1,0 +1,18 @@
+cc_binary {
+    name: "vendor.example.calculator@1.0-service",
+    relative_install_path: "hw",
+    proprietary: true,
+    srcs: [
+        "Calculator.cpp",
+        "service.cpp",
+    ],
+    shared_libs: [
+        "libhidlbase",
+        "libhidltransport",
+        "libutils",
+        "liblog",
+        "libbase",
+        "vendor.example.calculator@1.0",
+    ],
+    init_rc: ["vendor.example.calculator@1.0-service.rc"],
+}

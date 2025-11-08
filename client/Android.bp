@@ -1,0 +1,15 @@
+cc_binary {
+    name: "calculator_hidl_client",
+    proprietary: true,
+    srcs: [
+        "client.cpp",
+    ],
+    shared_libs: [
+        "libbase",
+        "libhidlbase",
+        "libhidltransport",
+        "libutils",
+        "liblog",
+        "vendor.example.calculator@1.0",
+    ],
+}

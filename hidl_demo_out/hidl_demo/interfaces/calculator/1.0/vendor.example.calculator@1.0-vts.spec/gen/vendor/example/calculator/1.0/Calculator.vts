@@ -1,0 +1,105 @@
+component_class: HAL_HIDL
+component_name: "ICalculator"
+
+component_type_version_major: 1
+component_type_version_minor: 0
+package: "vendor.example.calculator"
+
+import: "android.hidl.base@1.0::types"
+
+interface: {
+    api: {
+        name: "add"
+        is_inherited: false
+        return_type_hidl: {
+            name: "result"
+            type: TYPE_SCALAR
+            scalar_type: "int32_t"
+        }
+        arg: {
+            name: "a"
+            type: TYPE_SCALAR
+            scalar_type: "int32_t"
+        }
+        arg: {
+            name: "b"
+            type: TYPE_SCALAR
+            scalar_type: "int32_t"
+        }
+    }
+
+    api: {
+        name: "subtract"
+        is_inherited: false
+        return_type_hidl: {
+            name: "result"
+            type: TYPE_SCALAR
+            scalar_type: "int32_t"
+        }
+        arg: {
+            name: "a"
+            type: TYPE_SCALAR
+            scalar_type: "int32_t"
+        }
+        arg: {
+            name: "b"
+            type: TYPE_SCALAR
+            scalar_type: "int32_t"
+        }
+    }
+
+    api: {
+        name: "multiply"
+        is_inherited: false
+        return_type_hidl: {
+            name: "result"
+            type: TYPE_SCALAR
+            scalar_type: "int32_t"
+        }
+        arg: {
+            name: "a"
+            type: TYPE_SCALAR
+            scalar_type: "int32_t"
+        }
+        arg: {
+            name: "b"
+            type: TYPE_SCALAR
+            scalar_type: "int32_t"
+        }
+    }
+
+    api: {
+        name: "divide"
+        is_inherited: false
+        return_type_hidl: {
+            name: "status"
+            type: TYPE_SCALAR
+            scalar_type: "int32_t"
+        }
+        return_type_hidl: {
+            name: "result"
+            type: TYPE_SCALAR
+            scalar_type: "int32_t"
+        }
+        arg: {
+            name: "a"
+            type: TYPE_SCALAR
+            scalar_type: "int32_t"
+        }
+        arg: {
+            name: "b"
+            type: TYPE_SCALAR
+            scalar_type: "int32_t"
+        }
+    }
+
+    api: {
+        name: "getVersion"
+        is_inherited: false
+        return_type_hidl: {
+            name: "version"
+            type: TYPE_STRING
+        }
+    }
+
+}

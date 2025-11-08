@@ -1,0 +1,12 @@
+// HIDL接口编译配置
+hidl_interface {
+    name: "vendor.example.calculator@1.0",
+    root: "vendor.example",
+    srcs: [
+        "ICalculator.hal",
+    ],
+    interfaces: [
+        "android.hidl.base@1.0",
+    ],
+    gen_java: false,
+}

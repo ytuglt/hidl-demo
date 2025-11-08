@@ -1,0 +1,5 @@
+// HIDL package root配置
+hidl_package_root {
+    name: "vendor.example",
+    path: "frameworks/hidl_demo/interfaces",
+}
